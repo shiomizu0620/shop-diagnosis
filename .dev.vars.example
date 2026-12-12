@@ -1,0 +1,7 @@
+# .dev.vars にコピーして値を入れる（.dev.vars は git に入れない）
+# ローカルでは Access の検証を飛ばす
+DEV_SKIP_ACCESS=1
+# T2 で使う。Places API (New) だけに制限したキー
+GOOGLE_MAPS_API_KEY=
+# T6 で使う。Slack Incoming Webhook
+SLACK_WEBHOOK_URL=

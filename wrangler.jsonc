@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shop-diagnosis",
+  "main": "src/index.tsx",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  // workers.dev の URL は Access を通らないので閉じる。公開はカスタムドメイン + Access のみ。
+  "workers_dev": false,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "shop-diagnosis",
+      // `npx wrangler d1 create shop-diagnosis` で出た ID に置き換える（README 参照）
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // 例: "hackz.cloudflareaccess.com"。空のままだと本番では全リクエストを拒否する。
+    "ACCESS_TEAM_DOMAIN": "",
+    // Access アプリの Application Audience (AUD) Tag
+    "ACCESS_AUD": ""
+  },
+  // 毎朝 8:00 JST（= 23:00 UTC）に見込み客探し（T6 で中身を実装）
+  "triggers": { "crons": ["0 23 * * *"] }
+}
