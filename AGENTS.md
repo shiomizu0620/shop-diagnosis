@@ -14,6 +14,6 @@
 - Slack 通知は Incoming Webhook
 
 ## 作業の約束
-- 規約の線は docs/google-terms.md。「未確認」の項目に触れる実装は TODO コメントを残す。
+- 何を作るかは docs/product-spec.md。規約の線は docs/google-terms.md。「未確認」の項目に触れる実装は TODO コメントを残す。
 - 変更後は `npm run typecheck` を通す。`wrangler.jsonc` を変えたら `npm run types` も。
 - D1 のスキーマ変更は `migrations/` に新しい番号のファイルを足す（既存ファイルは書き換えない）。

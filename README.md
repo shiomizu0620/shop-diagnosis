@@ -4,6 +4,7 @@
 
 - 設計書（正本）: https://claude.ai/artifact/9UxL2wMFyM9aBjTbmS39gz
 - 要約: docs/design.md
+- プロダクト仕様（1段目）: docs/product-spec.md
 - 作業の分け方: docs/tasks.md
 - エージェント向けのルール: AGENTS.md
 
